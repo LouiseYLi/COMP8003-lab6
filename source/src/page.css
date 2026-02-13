@@ -1,0 +1,93 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+.background-overlay {
+    /* Replace with the actual URL of the campus image */
+    background: url('campus.jpg') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.9); /* Semi-transparent white */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.card-header {
+    background-color: #003366; /* BCIT Blue */
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-header h1 {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.card-body {
+    padding: 40px;
+    color: #555;
+}
+
+.card-body h2 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: #0000ff;
+    color: white;
+}
+
+.btn-outline {
+    background-color: white;
+    color: #0000ff;
+    border: 1px solid #ccc;
+}
+
+.separator {
+    margin: 10px 0;
+    font-size: 12px;
+}
+
+.signup-text {
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+.signup-text a {
+    color: #0000ff;
+    text-decoration: none;
+}
+
+.powered-by {
+    margin-top: 40px;
+    font-size: 10px;
+    text-transform: uppercase;
+    color: #888;
+}
